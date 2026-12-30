@@ -944,3 +944,96 @@ a:focus-visible {
         font-size: 1.6rem;
     }
 }
+
+/* ---------- Power BI Dark Studio Theme Overrides ---------- */
+[data-theme="dark"] {
+    --primary: #F2C811;
+    --primary-light: #38BDF8;
+    --secondary: #01B8AA;
+    --bg: #111217;
+    --card-bg: #1B1D24;
+    --heading: #F8FAFC;
+    --text: #CBD5E1;
+    --border: #2C303C;
+    --shadow: rgba(0, 0, 0, 0.45);
+    --shadow-lg: rgba(0, 0, 0, 0.65);
+    --nav-bg: 17, 18, 23;
+    --footer-bg: #0D0E12;
+    --footer-text: #94A3B8;
+}
+
+[data-theme="dark"] body {
+    background-color: #111217;
+    color: #CBD5E1;
+}
+
+[data-theme="dark"] .hero {
+    background: linear-gradient(135deg, #111217 0%, #16181F 55%, #1E2433 100%);
+    border-bottom: 1px solid #2C303C;
+}
+
+[data-theme="dark"] .shape-1 {
+    background: rgba(242, 200, 17, 0.16);
+}
+
+[data-theme="dark"] .shape-2 {
+    background: rgba(1, 184, 170, 0.16);
+}
+
+[data-theme="dark"] .hero-content h1 {
+    background: linear-gradient(90deg, #F8FAFC 0%, #F2C811 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+[data-theme="dark"] .btn-primary {
+    background: #F2C811;
+    color: #111217;
+    border-color: #F2C811;
+    font-weight: 700;
+}
+
+[data-theme="dark"] .btn-white {
+    background: #F2C811;
+    color: #111217;
+}
+
+[data-theme="dark"] .about-card,
+[data-theme="dark"] .impact-card,
+[data-theme="dark"] .featured-wrapper {
+    background: #1B1D24;
+    border: 1px solid #2C303C;
+}
+
+[data-theme="dark"] .about-card:hover,
+[data-theme="dark"] .impact-card:hover {
+    border-color: #F2C811;
+}
+
+[data-theme="dark"] .card-icon {
+    background: linear-gradient(135deg, #01B8AA, #38BDF8);
+    color: #111217;
+}
+
+[data-theme="dark"] .impact {
+    background: #16181F;
+    border-top: 1px solid #2C303C;
+    border-bottom: 1px solid #2C303C;
+}
+
+[data-theme="dark"] .cta {
+    background: linear-gradient(135deg, #16181F 0%, #1B1D24 100%);
+    border-top: 1px solid #2C303C;
+    border-bottom: 1px solid #2C303C;
+}
+
+[data-theme="dark"] .scroll-top {
+    background: #F2C811;
+    color: #111217;
+}
+
+[data-theme="dark"] .footer-bottom a {
+    color: #38BDF8;
+    text-decoration: underline;
+}
+

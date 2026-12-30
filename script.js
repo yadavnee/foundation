@@ -29,8 +29,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==================== 2. Dark Mode Toggle ====================
-    // Check for saved user preference, default to light
-    const savedTheme = localStorage.getItem('theme') || 'light';
+    // Check for saved user preference, default to dark
+    const savedTheme = localStorage.getItem('theme') || 'dark';
     html.setAttribute('data-theme', savedTheme);
 
     themeToggle.addEventListener('click', () => {
